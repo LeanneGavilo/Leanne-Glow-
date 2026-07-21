@@ -1,0 +1,292 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#fff8fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:#ff69b4;
+    padding:15px 0;
+    position:sticky;
+    top:0;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    color:#ffe3ef;
+}
+
+/* Mobile Menu */
+#menu-btn{
+    display:none;
+    background:white;
+    color:#ff69b4;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* Hero */
+.hero{
+    height:80vh;
+    background:linear-gradient(rgba(255,105,180,.5),rgba(255,105,180,.5)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1200");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h2{
+    font-size:48px;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:white;
+    color:#ff69b4;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:5px;
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff69b4;
+    color:white;
+}
+
+/* Greeting */
+.greeting{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.greeting h2{
+    color:#ff69b4;
+    margin-bottom:10px;
+}
+
+/* Page Title */
+.page-title{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.page-title h2{
+    font-size:38px;
+    color:#ff69b4;
+}
+
+.page-title p{
+    margin-top:10px;
+}
+
+/* Products */
+.products{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding-bottom:50px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    margin-bottom:15px;
+}
+
+.buy-btn{
+    margin-bottom:20px;
+}
+
+/* Footer */
+footer{
+    background:#ff69b4;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Tablet */
+@media(max-width:768px){
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+#menu-btn{
+display:block;
+}
+
+nav{
+display:none;
+width:100%;
+margin-top:15px;
+}
+
+nav.show{
+display:block;
+}
+
+.container{
+flex-direction:column;
+align-items:flex-start;
+}
+
+nav ul{
+flex-direction:column;
+width:100%;
+}
+
+nav ul li{
+margin:10px 0;
+}
+
+.hero-content h2{
+font-size:34px;
+}
+
+}
+
+/* Mobile */
+@media(max-width:500px){
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.hero-content h2{
+font-size:28px;
+}
+
+.hero-content p{
+font-size:16px;
+}
+
+.logo{
+font-size:24px;
+}
+
+}
+/* Contact Page */
+
+.contact-section{
+    width:90%;
+    max-width:700px;
+    margin:40px auto 60px;
+}
+
+.contact-section form{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact-section label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.contact-section input,
+.contact-section textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+.contact-section textarea{
+    resize:vertical;
+}
+
+.contact-section .btn{
+    width:100%;
+}
